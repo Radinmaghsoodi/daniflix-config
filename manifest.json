@@ -9,10 +9,6 @@
     "series": {
       "version": 1,
       "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/series.json"
-    },
-    "kids": {
-      "version": 1,
-      "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/kids.json"
     }
   }
 }
