@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_at": "2026-12-24",
   "categories": {
     "movies": {
@@ -8,9 +8,11 @@
       "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/movies.json"
     },
     "series": {
-      "version": 7,
+      "version": 8,
       "count": 4918,
-      "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/series.json"
+      "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/series.json",
+      "episodes_base_url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/episodes",
+      "shards": 50
     }
   }
 }
