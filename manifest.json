@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-24",
+  "categories": {
+    "movies": {
+      "version": 5,
+      "count": 21948,
+      "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/movies.json"
+    },
+    "series": {
+      "version": 7,
+      "count": 4918,
+      "url": "https://raw.githubusercontent.com/Radinmaghsoodi/daniflix-config/refs/heads/main/series.json"
+    }
+  }
+}
