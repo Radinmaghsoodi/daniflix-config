@@ -1,8 +1,8 @@
 {
   "maintenance": false,
   "maintenance_message": "سرور DaniFlix در حال بروزرسانی است، لطفاً چند دقیقه دیگر تلاش کنید.",
-  "force_update": false,
-  "min_version_code": 1,
+  "force_update": true,
+  "min_version_code": 2,
   "latest_version_code": 2,
   "update_title": "نسخه جدید DaniFlix آماده است",
   "update_message": "برای دریافت قابلیت‌های جدید و رفع باگ‌ها، اپ را بروزرسانی کنید.",
